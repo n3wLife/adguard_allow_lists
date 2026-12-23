@@ -8,7 +8,7 @@
 ! GitHub issues: https://github.com/n3wlife/adguard_allow_lists/issues
 ! GitHub pull requests: https://github.com/n3wlife/adguard_allow_lists/pulls
 ! 
-! -----------------------Allow Blink Networks to ensure Camera Access-----------------------!
+! ----------------------- Allow Blink Networks to ensure Camera Access -----------------------!
 ! *** n3wlife:adguard_allow_lists/adguard_allow_blink.txt ***
 ! ----------------------- Core Blink domains -----------------------!
 @@||rest-prod.immedia-semi.com
